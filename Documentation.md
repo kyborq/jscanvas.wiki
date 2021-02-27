@@ -4,6 +4,10 @@
 
 ### Game
 
+```js
+new Game(width, height);
+```
+
 ### Scene
 
 ### Sprite
